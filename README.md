@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LEEBROWN CLEANIT - Professional Laundry & Dry Cleaning Platform
 
 A high-performance, full-stack web application designed for a premium laundry and shoe-cleaning service in Pretoria. This project showcases a modern, responsive user experience coupled with a robust administrative backend.
@@ -87,3 +88,6 @@ src/
 
 **Developer**: [SUB-Bzero](https://github.com/SUB-Bzero)  
 **Project Link**: [https://github.com/SUB-Bzero/shoe-cleaning](https://github.com/SUB-Bzero/shoe-cleaning)
+=======
+# shoe-cleaning
+>>>>>>> 1833d302ee49be11ea6cd3e1aeadec01facc97f7
